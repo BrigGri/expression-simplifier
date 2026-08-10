@@ -1,0 +1,23 @@
+# Code::Blocks build files
+bin/
+obj/
+
+# Code::Blocks user-specific files
+*.layout
+*.depend
+
+# Visual Studio Code settings
+.vscode/
+
+# Generated program output
+out.txt
+
+# Compiled binaries
+*.exe
+*.o
+*.a
+*.dll
+
+# OS files
+.DS_Store
+Thumbs.db
